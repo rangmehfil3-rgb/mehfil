@@ -1,0 +1,451 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mehfil: shayari, poetry and thought</title>
+<meta name="description" content="Shayari, poems, thought, music and art."><meta property="og:image" content="https://mehfil-harsh.netlify.app/og.png"><meta name="twitter:card" content="summary_large_image"><meta property="og:title" content="Mehfil"><meta property="og:description" content="A gathering place for words and art."><link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 1 1%22><circle cx=%22.5%22 cy=%22.5%22 r=%22.5%22 fill=%22%23f2a71b%22/></svg>">
+<link href="https://fonts.googleapis.com/css2?family=Karla:wght@400;700&family=Tiro+Devanagari+Hindi:ital@0;1&family=Noto+Nastaliq+Urdu&family=Great+Vibes&display=swap" rel="stylesheet">
+<style>
+:root{--night:#17214a;--paper:#eceef6;--ink:#161a2e;--flame:#f2a71b;--rose:#a8284f;color-scheme:light dark}
+@media(prefers-color-scheme:dark){:root{--paper:#0f1430;--ink:#e8e9f4;--rose:#f27a9c}}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 Karla,sans-serif}
+.verse,h1,h2,h3{font-family:'Tiro Devanagari Hindi','Noto Nastaliq Urdu',serif;font-weight:400}
+.verse{white-space:pre-wrap;font-size:1.25rem;line-height:2;overflow-wrap:anywhere}
+header{background:var(--night);color:#eef0fa;padding:20px max(20px,calc(50% - 430px)) 56px;border-radius:0 0 50% 50%/0 0 48px 48px}
+nav{display:flex;flex-wrap:wrap;gap:20px;align-items:center}nav b{font:1.7rem 'Tiro Devanagari Hindi',serif;margin-right:auto}
+a{color:inherit}header a{text-decoration:none}
+.shama{width:22px;height:36px;margin:44px auto 8px;background:radial-gradient(circle at 50% 75%,#fff3c4,var(--flame) 55%,#d4531c);border-radius:50% 50% 50% 50%/70% 70% 30% 30%;box-shadow:0 0 70px 24px #f2a71b55;animation:f 2.4s ease-in-out infinite alternate}
+@keyframes f{to{transform:scale(.92,1.08) rotate(3deg)}}@media(prefers-reduced-motion:reduce){.shama{animation:none}}
+header h1{text-align:center;font-size:clamp(1.6rem,5vw,2.8rem);line-height:1.7;margin:10px 0;white-space:pre-line}header p{text-align:center;margin:0}
+main{max-width:700px;margin:auto;padding:28px 20px 80px}
+article{padding:30px 0;border-bottom:3px double #8888}article h3{margin:0;font-size:1.6rem;color:var(--rose)}
+article:nth-child(even) .verse,article:nth-child(even) h3,article:nth-child(even) small{text-align:right}article:nth-child(even) .row{justify-content:flex-end}
+.row{display:flex;flex-wrap:wrap;gap:8px}
+input,textarea,select,button{font:inherit;color:inherit;background:transparent;border:1px solid #8889;border-radius:4px;padding:9px 14px}
+input,textarea{width:100%;margin:5px 0}select option{color:#000}button{cursor:pointer}.go,.on{background:var(--flame);color:#1a1200;border-color:var(--flame)}
+:focus-visible{outline:3px solid var(--flame)}table{width:100%;border-collapse:collapse}td,th{padding:8px;border-bottom:1px solid #8886;text-align:left}
+
+header{position:relative;z-index:2;min-height:88vh;border-radius:0;padding-bottom:150px;background:linear-gradient(#17214acc,#17214a88 50%,#2a0f2eee),url("https://commons.wikimedia.org/wiki/Special:FilePath/Fountain%20pen%20writing%20%28literacy%29.jpg?width=1920"),url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%20400%20300%27%3E%3Crect%20width%3D%27400%27%20height%3D%27300%27%20fill%3D%27%233b2a4d%27/%3E%3Cpath%20d%3D%27M40%2050L250%2030L275%20265L60%20280Z%27%20fill%3D%27%23f6ecd4%27/%3E%3Cpath%20d%3D%27M75%2095q40-14%2075%200t75-4M80%20135q45-14%2080%200t70-4M85%20175q35-12%2070%200t50-2%27%20stroke%3D%27%2317214a%27%20stroke-width%3D%274%27%20fill%3D%27none%27/%3E%3Cpath%20d%3D%27M355%2025L215%20215l-12%2038%2030-24L372%2040Z%27%20fill%3D%27%23f2a71b%27%20stroke%3D%27%231a1200%27%20stroke-width%3D%273%27/%3E%3Cpath%20d%3D%27M290%20205h60v20q28%2015%2024%2055h-108q-4-40%2024-55Z%27%20fill%3D%27%2317214a%27%20stroke%3D%27%23f2a71b%27%20stroke-width%3D%274%27/%3E%3C/svg%3E") center/cover}
+header h1{text-shadow:0 2px 18px #000}
+nav{gap:8px}.tab{position:relative}.tab>a{display:block;padding:8px 16px;border-radius:30px;transition:.25s}
+.tab:hover>a,.tab:focus-within>a{background:var(--flame);color:#1a1200;transform:translateY(-3px)}
+.pop{position:absolute;right:0;top:100%;min-width:220px;padding:10px;border-radius:4px 22px;background:#fffaf0;color:#161a2e;box-shadow:0 18px 40px #0007;opacity:0;visibility:hidden;transform:translateY(16px) rotate(-3deg);transition:.3s;z-index:5}
+.tab:hover .pop,.tab:focus-within .pop{opacity:1;visibility:visible;transform:none;animation:float 3s ease-in-out .3s infinite}
+.pop a,.pop button{display:block;width:100%;text-align:left;border:0;padding:8px 12px;border-radius:14px;color:inherit}
+.pop a:hover,.pop button:hover{background:#f2a71b55;padding-left:20px}
+@keyframes float{50%{translate:0 6px}}
+.tiles{flex-wrap:wrap;position:relative;z-index:3;display:flex;justify-content:center;gap:clamp(8px,3vw,36px);margin:-100px auto 0;padding:0 14px;max-width:900px}
+.tile{flex:1 1 130px;max-width:180px;min-width:0;padding:10px 10px 6px;background:#fffaf0;color:#161a2e;border:0;border-radius:2px;box-shadow:0 14px 30px #0006;rotate:var(--r);transition:.35s}
+.tile img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;filter:sepia(.35)}.tile span{font:clamp(.95rem,3vw,1.35rem) 'Tiro Devanagari Hindi',serif}
+.tile:hover,.tile:focus-visible{rotate:0deg;translate:0 -18px;scale:1.06}.tile:hover img{filter:none}
+article{margin:26px 0;padding:28px clamp(18px,4vw,36px);border:0;border-radius:3px 36px;background:#8881 repeating-linear-gradient(transparent 0 39px,#7782b322 39px 40px);box-shadow:0 6px 22px #0002;transition:.3s}
+article:hover{translate:0 -6px;box-shadow:0 20px 38px #0004}
+main button{border-radius:30px;transition:.2s}main button:hover{translate:0 -3px;border-color:var(--flame)}
+footer{text-align:center;font-size:.8rem;padding:24px}
+@media(max-width:560px){nav b{width:100%}.pop{left:0;right:auto}.tab:last-child .pop{left:auto;right:0}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+#back{position:fixed;left:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:9;background:var(--flame);color:#1a1200;border:0;border-radius:30px;padding:12px 20px;box-shadow:0 8px 22px #0007}#back[hidden]{display:none}
+.write{background:var(--flame);color:#1a1200;padding:8px 18px;border-radius:30px;font-weight:700}
+.empty{margin-top:24px;min-height:340px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:24px;text-align:center;border-radius:3px 36px;color:#fff;font:1.5rem 'Tiro Devanagari Hindi',serif;text-shadow:0 2px 10px #000;background:linear-gradient(#17214a88,#17214acc),url("https://commons.wikimedia.org/wiki/Special:FilePath/Silver%20Pot%2C%20paper%2C%20ink%20%26%20pen.jpg?width=960") center/cover,url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%20400%20300%27%3E%3Crect%20width%3D%27400%27%20height%3D%27300%27%20fill%3D%27%233b2a4d%27/%3E%3Cpath%20d%3D%27M40%2050L250%2030L275%20265L60%20280Z%27%20fill%3D%27%23f6ecd4%27/%3E%3Cpath%20d%3D%27M75%2095q40-14%2075%200t75-4M80%20135q45-14%2080%200t70-4M85%20175q35-12%2070%200t50-2%27%20stroke%3D%27%2317214a%27%20stroke-width%3D%274%27%20fill%3D%27none%27/%3E%3Cpath%20d%3D%27M355%2025L215%20215l-12%2038%2030-24L372%2040Z%27%20fill%3D%27%23f2a71b%27%20stroke%3D%27%231a1200%27%20stroke-width%3D%273%27/%3E%3Cpath%20d%3D%27M290%20205h60v20q28%2015%2024%2055h-108q-4-40%2024-55Z%27%20fill%3D%27%2317214a%27%20stroke%3D%27%23f2a71b%27%20stroke-width%3D%274%27/%3E%3C/svg%3E") center/cover}.empty .write{font:700 1rem Karla,sans-serif;text-shadow:none;text-decoration:none}
+nav .tab>a,nav .write,.row button[data-k]{padding:12px 24px;border-radius:30px;font-weight:700}
+nav .tab:nth-of-type(1)>a{background:#e8577e;color:#10132a}
+nav .tab:nth-of-type(2)>a{background:#2fb39a;color:#10132a}
+nav .tab:nth-of-type(3)>a{background:#7c8cf8;color:#10132a}
+nav .write{background:#f2a71b;color:#10132a}.row{row-gap:10px}
+.row button[data-k]:nth-child(1){background:#f2a71b;border-color:#f2a71b;color:#10132a}
+.row button[data-k]:nth-child(2){background:#e8577e;border-color:#e8577e;color:#10132a}
+.row button[data-k]:nth-child(3){background:#2fb39a;border-color:#2fb39a;color:#10132a}
+.row button[data-k]:nth-child(4){background:#7c8cf8;border-color:#7c8cf8;color:#10132a}
+.row button[data-k]:nth-child(5){background:#f07a45;border-color:#f07a45;color:#10132a}
+.row button[data-k]:nth-child(6){background:#b980e0;border-color:#b980e0;color:#10132a}
+.row button[data-k].on{outline:3px solid var(--ink);outline-offset:2px}
+.tile:nth-child(1){background:#f2a71b;color:#10132a;padding:14px 14px 12px;border-radius:14px}
+.tile:nth-child(2){background:#e8577e;color:#10132a;padding:14px 14px 12px;border-radius:14px}
+.tile:nth-child(3){background:#2fb39a;color:#10132a;padding:14px 14px 12px;border-radius:14px}
+.tile:nth-child(4){background:#7c8cf8;color:#10132a;padding:14px 14px 12px;border-radius:14px}
+.tile:nth-child(5){background:#f07a45;color:#10132a;padding:14px 14px 12px;border-radius:14px}
+header{background:linear-gradient(#17214ab3,#17214a66 50%,#2a0f2ee6),url("https://commons.wikimedia.org/wiki/Special:FilePath/Bird%20Feather%20Feather%20Paper%20inkwell%20pen%20inkblot%20Edited%202020.jpg?width=1920") center/cover,url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%20400%20300%27%3E%3Crect%20width%3D%27400%27%20height%3D%27300%27%20fill%3D%27%233b2a4d%27/%3E%3Cpath%20d%3D%27M40%2050L250%2030L275%20265L60%20280Z%27%20fill%3D%27%23f6ecd4%27/%3E%3Cpath%20d%3D%27M75%2095q40-14%2075%200t75-4M80%20135q45-14%2080%200t70-4M85%20175q35-12%2070%200t50-2%27%20stroke%3D%27%2317214a%27%20stroke-width%3D%274%27%20fill%3D%27none%27/%3E%3Cpath%20d%3D%27M355%2025L215%20215l-12%2038%2030-24L372%2040Z%27%20fill%3D%27%23f2a71b%27%20stroke%3D%27%231a1200%27%20stroke-width%3D%273%27/%3E%3Cpath%20d%3D%27M290%20205h60v20q28%2015%2024%2055h-108q-4-40%2024-55Z%27%20fill%3D%27%2317214a%27%20stroke%3D%27%23f2a71b%27%20stroke-width%3D%274%27/%3E%3C/svg%3E") center/cover}
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(color-mix(in srgb,var(--paper) 84%,transparent),color-mix(in srgb,var(--paper) 84%,transparent)),url("https://commons.wikimedia.org/wiki/Special:FilePath/Fountain%20pen%20writing%20%28literacy%29.jpg?width=1920") center/cover}
+header{min-height:0;padding-bottom:130px}.shama{margin-top:28px}#find{display:flex;gap:8px;max-width:620px;margin:24px auto 0}#find input{margin:0;background:#fff;color:#161a2e;border-radius:30px;padding:14px 22px;min-width:0}#find button{border-radius:30px;padding:0 26px}.poet{border:1px solid #8889;border-radius:30px;padding:10px 20px;text-decoration:none}
+nav b{font:400 3.4rem/1.3 'Great Vibes',cursive;color:#ffd47a;text-shadow:0 3px 14px #000a;padding-right:8px}
+header{background:linear-gradient(#17214ab3,#17214a66 50%,#2a0f2ee6),var(--top,url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%20400%20300%27%3E%3Crect%20width%3D%27400%27%20height%3D%27300%27%20fill%3D%27%233b2a4d%27/%3E%3Cpath%20d%3D%27M40%2050L250%2030L275%20265L60%20280Z%27%20fill%3D%27%23f6ecd4%27/%3E%3Cpath%20d%3D%27M75%2095q40-14%2075%200t75-4M80%20135q45-14%2080%200t70-4M85%20175q35-12%2070%200t50-2%27%20stroke%3D%27%2317214a%27%20stroke-width%3D%274%27%20fill%3D%27none%27/%3E%3Cpath%20d%3D%27M355%2025L215%20215l-12%2038%2030-24L372%2040Z%27%20fill%3D%27%23f2a71b%27%20stroke%3D%27%231a1200%27%20stroke-width%3D%273%27/%3E%3Cpath%20d%3D%27M290%20205h60v20q28%2015%2024%2055h-108q-4-40%2024-55Z%27%20fill%3D%27%2317214a%27%20stroke%3D%27%23f2a71b%27%20stroke-width%3D%274%27/%3E%3C/svg%3E")) center/cover,url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%20400%20300%27%3E%3Crect%20width%3D%27400%27%20height%3D%27300%27%20fill%3D%27%233b2a4d%27/%3E%3Cpath%20d%3D%27M40%2050L250%2030L275%20265L60%20280Z%27%20fill%3D%27%23f6ecd4%27/%3E%3Cpath%20d%3D%27M75%2095q40-14%2075%200t75-4M80%20135q45-14%2080%200t70-4M85%20175q35-12%2070%200t50-2%27%20stroke%3D%27%2317214a%27%20stroke-width%3D%274%27%20fill%3D%27none%27/%3E%3Cpath%20d%3D%27M355%2025L215%20215l-12%2038%2030-24L372%2040Z%27%20fill%3D%27%23f2a71b%27%20stroke%3D%27%231a1200%27%20stroke-width%3D%273%27/%3E%3Cpath%20d%3D%27M290%20205h60v20q28%2015%2024%2055h-108q-4-40%2024-55Z%27%20fill%3D%27%2317214a%27%20stroke%3D%27%23f2a71b%27%20stroke-width%3D%274%27/%3E%3C/svg%3E") center/cover}
+body::before{background:linear-gradient(color-mix(in srgb,var(--paper) 84%,transparent),color-mix(in srgb,var(--paper) 84%,transparent)),var(--low,none) center/cover}
+#fresh{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:9;background:#2fb39a;color:#10132a;border:0;border-radius:30px;padding:12px 20px;font-weight:700;box-shadow:0 8px 22px #0007}footer{padding-bottom:90px}
+.tab.open .pop{opacity:1;visibility:visible;transform:none}
+@media(max-width:560px){.tab{position:static}nav{position:relative;gap:6px}nav .tab>a,nav .write{padding:9px 13px!important}.pop,.tab:last-child .pop{left:0;right:0;top:100%}
+header h1{font-size:1.25rem}.tiles{gap:8px}.tile{flex:0 0 29%;padding:6px!important}#fresh{padding:8px 12px;font-size:.85rem}#back{padding:8px 14px}table{font-size:.85rem}td,th{padding:5px 2px}}
+#admin{position:fixed;right:16px;bottom:calc(72px + env(safe-area-inset-bottom));z-index:9;background:#e8577e;color:#10132a;border:0;border-radius:30px;padding:12px 20px;font-weight:700;box-shadow:0 8px 22px #0007}#contact{position:fixed;right:16px;bottom:calc(128px + env(safe-area-inset-bottom));z-index:9;background:#fffaf0;color:#161a2e;padding:4px 20px 16px;border-radius:4px 22px;box-shadow:0 12px 30px #0007}#contact[hidden]{display:none}footer{padding-bottom:150px}@media(max-width:560px){#admin{padding:8px 12px;font-size:.85rem}}
+#fresh{left:50%!important;right:auto!important;transform:translateX(-50%);white-space:nowrap}
+#back{bottom:calc(16px + env(safe-area-inset-bottom))}
+.now{display:flex;justify-content:space-between;align-items:center;gap:12px;overflow-wrap:anywhere}.now[hidden]{display:none}.now h2{margin:0;min-width:0}.tile.sel{outline:4px solid var(--ink);outline-offset:3px}
+.links{display:flex;flex-wrap:wrap;justify-content:center;gap:14px 36px}.links a{padding:6px 4px}.piece{display:block;max-width:100%;margin:12px auto;border-radius:12px}audio{width:100%;margin:12px 0}.up{display:block}.up[hidden]{display:none}
+.float{display:block;margin:22px 0;padding:22px 28px;border-radius:4px 28px;background:#fffaf0;color:#161a2e;text-decoration:none;box-shadow:0 12px 28px #0005;overflow-wrap:anywhere;animation:float 4s ease-in-out infinite}
+.float:nth-child(even){animation-delay:-2s}.float h3{margin:0;font-size:1.5rem;color:#a8284f}.float:hover,.float:focus-visible{animation-play-state:paused;box-shadow:0 20px 40px #0007;outline:3px solid var(--flame)}
+body.page header{min-height:0;padding-bottom:18px}body.page header>:not(nav),body.page .tiles{display:none}
+.crew{text-align:center;margin-top:40px}.crew summary{display:inline-block;list-style:none;cursor:pointer;background:#f2a71b;color:#10132a;font-weight:700;border-radius:30px;padding:14px 28px}.crew summary::-webkit-details-marker{display:none}
+.crew>div{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:16px;padding:22px;background:#fffaf0;color:#161a2e;border-radius:4px 28px;box-shadow:0 18px 40px #0007;animation:float 4s ease-in-out infinite}.crew a{padding:8px 18px;border-radius:30px;background:#f2a71b33;text-decoration:none;overflow-wrap:anywhere}.crew a:hover{background:#f2a71b}
+.sign{font:1.8rem 'Great Vibes',cursive;margin:18px 0}.who{text-align:center}.who img{width:96px;height:96px;border-radius:50%;object-fit:cover}
+#toast{position:fixed;top:16px;left:50%;transform:translateX(-50%);width:min(92vw,460px);background:#fffaf0;color:#17214a;border-left:5px solid #f2a71b;padding:14px 18px;border-radius:8px;box-shadow:0 10px 30px #0006;z-index:20}#toast:empty{display:none}header h1 small{display:block;font-size:.9rem}
+.float{--c:#f2a71b;position:relative;display:grid;grid-template-columns:auto 1fr;column-gap:20px;align-items:center;padding:26px 30px;border:2px solid var(--c);border-radius:6px 36px;background:radial-gradient(circle at 100% 0,color-mix(in srgb,var(--c) 40%,transparent),transparent 55%),linear-gradient(135deg,#fffdf6,#f7ecd6);box-shadow:0 0 0 6px color-mix(in srgb,var(--c) 22%,transparent),0 16px 34px #0006}
+.float::after{content:"";position:absolute;inset:7px;border:1px dashed color-mix(in srgb,var(--c) 70%,transparent);border-radius:3px 29px;pointer-events:none}
+.seal{grid-row:span 3;width:64px;height:64px;border-radius:50%;display:grid;place-items:center;font:normal 1.9rem serif;color:#fffdf6;background:radial-gradient(circle at 35% 30%,var(--c),color-mix(in srgb,var(--c) 55%,#17214a));box-shadow:0 5px 12px #0005,inset 0 0 0 4px #ffffff44;transition:.4s}
+.float h3{color:#17214a;font-size:1.7rem;line-height:1.5}.float small{color:#5a5470}.read{justify-self:end;font-weight:700;color:color-mix(in srgb,var(--c) 45%,#17214a)}
+.float:hover .seal,.float:focus-visible .seal{rotate:360deg;scale:1.1}.k-Poem{--c:#e8577e}.k-Thought{--c:#2fb39a}.k-Music{--c:#7c8cf8}.k-Art{--c:#f07a45}
+@media(max-width:560px){.float{padding:20px;column-gap:14px}.seal{width:46px;height:46px;font-size:1.3rem}.float h3{font-size:1.35rem}}
+article.read-page,article.read-page:hover{translate:none;background:#fffdf7;color:#1b1f36;padding:clamp(24px,6vw,52px);border-radius:20px;box-shadow:0 18px 44px #0006}
+.post-head{margin-bottom:28px;padding-bottom:24px;border-bottom:1px solid #1b1f3622;text-align:left}
+article .chip{display:inline-block;padding:4px 14px;border-radius:30px;background:#f2a71b33;font:700 .85rem Karla,sans-serif}
+article .post-head h2{margin:12px 0 18px;font-size:clamp(2rem,6vw,2.8rem);line-height:1.4;color:#17214a;overflow-wrap:anywhere}
+.author{display:inline-flex;align-items:center;gap:12px;text-decoration:none;min-height:48px}.author i{flex:none;width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:#17214a;color:#ffd47a;font:normal 1.4rem 'Tiro Devanagari Hindi',serif}
+.author span{display:flex;flex-direction:column;line-height:1.4}.author b{font-size:1.1rem}.author small{color:#565a72}.author:hover b{text-decoration:underline}
+article.read-page .verse{font-size:1.3rem;line-height:2.1;text-align:left}
+body.page #find,body.page #admin,body.page #contact{display:none!important}body.page main{padding-bottom:110px}
+.float .seal{grid-row:span 4}.meta{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:10px;font-size:.88rem;color:#4a4563}.meta span{white-space:nowrap}
+.float{animation:none;border:10px solid var(--c);border-radius:14px;box-shadow:0 16px 32px #0006;transition:.3s;background:var(--tex),#fffaf0}
+.float::after{display:none}.float:hover,.float:focus-visible{rotate:0deg;translate:0 -6px;outline:3px solid #fff}
+.float .seal{width:108px;height:100px;border-radius:4px;padding:6px 6px 14px;background:#fff;box-shadow:0 6px 14px #0004;rotate:-4deg}.float:hover .seal{rotate:0deg;scale:1.06}
+.seal img{width:100%;height:100%;object-fit:cover;display:block}
+.float.k-Shayari{--tex:repeating-linear-gradient(45deg,#f2a71b18 0 2px,transparent 2px 18px),repeating-linear-gradient(-45deg,#f2a71b18 0 2px,transparent 2px 18px)}
+.float.k-Poem{--tex:repeating-linear-gradient(transparent 0 27px,#e8577e2b 27px 28px)}
+.float.k-Thought{--tex:radial-gradient(#2fb39a40 2px,transparent 2.5px) 0 0/20px 20px}
+.float.k-Music{--tex:repeating-linear-gradient(transparent 0 9px,#7c8cf833 9px 10px,transparent 10px 19px,#7c8cf833 19px 20px,transparent 20px 52px)}
+.float.k-Art{--tex:radial-gradient(circle at 92% 18%,#f07a4555 0 34px,transparent 35px),radial-gradient(circle at 78% 90%,#2fb39a40 0 26px,transparent 27px),radial-gradient(circle at 60% 8%,#b980e040 0 18px,transparent 19px)}
+.float.v0{rotate:-1deg;border-radius:6px 38px}
+.float.v1{rotate:1deg;grid-template-columns:1fr auto;border-radius:38px 6px}.v1 .seal{grid-column:2;grid-row:1/span 4;rotate:5deg}.float.v1>:not(.seal){grid-column:1}
+.float.v2{rotate:.6deg;border-width:4px 4px 4px 18px}.v2 .seal{border-radius:50%;padding:5px;width:100px}.v2 .seal img{border-radius:50%}
+.float.v3{rotate:-.6deg;border-width:18px 4px 4px;border-radius:4px}
+.float.v3::before{content:"";position:absolute;top:-28px;left:42px;width:86px;height:24px;background:#fff9;rotate:-5deg}
+@media(max-width:560px){.float .seal{width:70px;height:72px;padding:4px 4px 10px}}
+.cmt{display:flex;flex-wrap:wrap;align-items:center;gap:6px;padding:10px 0;border-bottom:1px solid #8884;text-align:left}.cmt p{flex:1 1 220px;margin:0;overflow-wrap:anywhere}.cmt button{font-size:.8rem;padding:6px 12px}
+
+footer a,footer a:visited{text-decoration:none;color:inherit;transition:color .2s}footer a:hover,footer a:focus-visible{color:#f2a71b;text-decoration:none}
+.tip{margin:0;padding:8px 12px;text-align:center}
+body.page main{max-width:1040px}body.page::before{background:color-mix(in srgb,var(--paper) 93%,transparent)!important}
+body.page article.read-page,body.page article.read-page:hover{background:transparent!important;color:var(--ink)!important;box-shadow:none!important;border:0;padding:32px clamp(0px,4vw,40px)}
+body.page .post-head{border-color:#8886}body.page article .post-head h2,body.page .author,body.page .author small{color:var(--ink)!important}.author small{opacity:.75}
+body.page article .chip{color:var(--ink)}body.page article.read-page .verse{font-size:clamp(1.05rem,2.6vw,1.3rem);line-height:2}
+.who,.panel{background:color-mix(in srgb,var(--paper) 88%,transparent);border:1px solid #8884;border-radius:22px;box-shadow:0 12px 32px #0003;margin:0 0 28px;padding:clamp(20px,5vw,34px)}
+.who{display:flex;flex-direction:column;align-items:center;gap:12px;overflow-wrap:anywhere}.who img,.who-letter{width:118px;height:118px;border-radius:50%;object-fit:cover;border:4px solid #f2a71b;padding:3px}
+.who-letter{display:grid;place-items:center;font:3rem 'Tiro Devanagari Hindi',serif;background:#17214a;color:#ffd47a}
+.who .who-name{margin:4px 0 0;font-size:2.1rem;line-height:1.3}.who p{margin:0;max-width:46ch;line-height:1.7;white-space:pre-line}.who p:empty{display:none}
+.who .insta{display:inline-block;padding:10px 22px;border-radius:30px;border:1px solid #f2a71b;text-decoration:none;font-weight:700}.who .insta:hover{background:#f2a71b;color:#10132a}.who small{opacity:.75}
+.panel>h2:first-child{margin:0 0 20px;padding-bottom:12px;border-bottom:1px solid #8884;font-size:1.45rem}.panel form{display:flex;flex-direction:column;gap:14px;margin:0}.panel input,.panel textarea{margin:0}.panel label{display:block}.panel label input{margin-top:8px}.panel label[hidden]{display:none}.panel form>button,.panel form>select{align-self:flex-start;min-width:150px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:12px}.stats div{text-align:center;padding:16px 8px;border-radius:14px;background:#8881}.stats b{display:block;font-size:1.9rem;color:#f2a71b;line-height:1.2}.stats span{font-size:.9rem;text-transform:capitalize}
+.scroll{overflow-x:auto;margin-top:18px}.scroll td,.scroll th{padding:12px 8px;vertical-align:middle}.scroll td button{padding:6px 14px}
+.panel article,.panel article:hover{translate:none;background:#8881;box-shadow:none;border-radius:14px;margin:0 0 14px;padding:18px 20px}
+.panel article :is(h3,small,.verse){text-align:left!important}.panel article .verse{font-size:1.05rem;line-height:1.8}.out{text-align:center}
+body.page::before{background-color:transparent!important;background:linear-gradient(color-mix(in srgb,var(--paper) 55%,transparent),color-mix(in srgb,var(--paper) 55%,transparent)),var(--low,none) center/cover!important}
+body.page article.read-page,body.page article.read-page:hover{background:color-mix(in srgb,var(--paper) 62%,transparent)!important;-webkit-backdrop-filter:blur(16px) saturate(130%);backdrop-filter:blur(16px) saturate(130%);border:1px solid color-mix(in srgb,var(--ink) 18%,transparent)!important;border-radius:24px;box-shadow:inset 0 1px 0 #ffffff2e,0 16px 40px #0003!important;padding:clamp(22px,4vw,44px)}
+
+.write-to{display:none}
+body.page main{max-width:880px;padding:40px 16px 120px}
+body.page article.read-page,body.page article.read-page:hover{padding:clamp(36px,6vw,64px) clamp(16px,5vw,56px) 40px;border-radius:32px;margin-top:0;animation:ease-in .6s ease both}
+@keyframes ease-in{from{opacity:0;transform:translateY(14px)}}
+body.page article.read-page :is(.post-head,.post-head h2,.verse,.row){text-align:center!important;justify-content:center!important}
+body.page article .post-head{border:0;margin-bottom:8px;padding-bottom:0}
+body.page article .chip{background:none;border:1px solid #f2a71b88;font-weight:400;letter-spacing:.04em;padding:3px 16px}
+body.page article .post-head h2{margin:18px 0 14px;font-size:clamp(2rem,5vw,3rem)}
+.author{text-align:left;padding:4px 16px 4px 4px;border-radius:40px;transition:background .3s}.author:hover{background:#8882}.author i{width:42px;height:42px;font-size:1.2rem}.author b{font-size:1rem}
+.post-head::after,.write-to::before{content:"✦";display:block;color:#f2a71b;font-size:.8rem;margin:22px auto}
+body.page article.read-page .verse{font-size:clamp(1.05rem,2.1vw,1.28rem);line-height:2.15;letter-spacing:.008em;margin:0 auto;text-wrap:balance}
+body.page .write-to{display:block;text-align:center;margin:20px 0 30px}.write-to::before{margin:0 0 22px}
+.write-to a{display:inline-flex;align-items:center;gap:14px;text-align:left;text-decoration:none;padding:10px 28px 10px 10px;border-radius:60px;border:1px solid #f2a71b55;background:#f2a71b12;transition:.35s}.write-to a:hover{background:#f2a71b26;transform:translateY(-2px)}
+.write-to i{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:#f2a71b;color:#17214a;font-style:normal}.write-to span{display:flex;flex-direction:column;font:1.15rem/1.35 'Tiro Devanagari Hindi',serif}.write-to small{font:.75rem Karla,sans-serif;opacity:.7}
+body.page article .row{margin:0;gap:10px}body.page article .row button{padding:7px 18px;min-height:40px;font-size:.92rem;border-color:#8885}
+body.page form[data-f=comment]{display:flex;align-items:center;gap:6px;max-width:440px;margin:20px auto 0;padding:5px;border:1px solid #8885;border-radius:40px;transition:border-color .3s}
+body.page form[data-f=comment]:focus-within{border-color:#f2a71b}
+body.page form[data-f=comment] input{flex:1;min-width:0;margin:0;border:0;background:transparent;padding:8px 14px;font-size:.95rem}
+body.page form[data-f=comment] button{flex:none;margin:0;border:0;border-radius:30px;background:#f2a71b;color:#17214a;font-size:.88rem;font-weight:700;padding:9px 16px}
+body.page .cmt{max-width:440px;margin:0 auto}
+body.page main>p{margin:14px 0 0}body.page [data-report]{border:0;background:none;font-size:.82rem;opacity:.65}body.page [data-report]:hover{opacity:1;text-decoration:underline}
+body.page [data-feature]{display:block;margin:10px auto 0;background:transparent;color:var(--ink);border:1px solid #f2a71b88;font-size:.85rem;padding:8px 18px}body.page [data-feature]:hover{background:#f2a71b;color:#17214a}
+body.page button{transition:background .3s,color .3s,opacity .3s,translate .3s}
+@media(prefers-reduced-motion:reduce){body.page article.read-page{animation:none}}
+body.page form[data-f=comment] input:focus,body.page form[data-f=comment] input:focus-visible{outline:none;box-shadow:none}
+body.page form[data-f=comment]:focus-within{border-color:color-mix(in srgb,var(--ink) 55%,transparent)}
+
+header nav a{padding:10px 20px;border-radius:30px;text-decoration:none;transition:background .3s,color .3s}header nav a:hover,header nav a[data-on]{background:#f2a71b;color:#10132a}
+.dock{display:none}.join-note{text-align:center}
+.bone{height:96px;margin:18px 0;border-radius:18px;background:linear-gradient(100deg,#8881 30%,#8883 50%,#8881 70%) 0/300% 100%;animation:shine 1.4s linear infinite}@keyframes shine{to{background-position:-300% 0}}
+.liked{color:#ff6b93!important;border-color:#ff6b93!important;animation:beat .45s ease}@keyframes beat{50%{scale:1.18}}
+.more{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:36px}.more a{display:flex;flex-direction:column;gap:4px;padding:16px 20px;border-radius:18px;border:1px solid #8884;background:color-mix(in srgb,var(--paper) 70%,transparent);text-decoration:none;text-align:center;transition:.3s;overflow-wrap:anywhere}.more a:hover{border-color:#f2a71b;transform:translateY(-3px)}.more small{color:#f2a71b}.more b{font:1.25rem 'Tiro Devanagari Hindi',serif}
+.writing{max-width:680px;margin:auto}.writing h2{text-align:center;font-size:1.3rem;opacity:.8}.writing form{display:flex;flex-direction:column;gap:6px}.writing select{align-self:center;border-radius:30px}
+.writing input[name=title],.writing textarea{border:0;border-radius:0;background:transparent;text-align:center}.writing input[name=title]{font:2rem 'Tiro Devanagari Hindi',serif;border-bottom:1px solid #8885}.writing textarea{min-height:45vh;font:1.2rem/2 'Tiro Devanagari Hindi','Noto Nastaliq Urdu',serif;resize:vertical}
+.writing input[name=title]:focus-visible,.writing textarea:focus-visible{outline:none;background:#8881}.writing input[name=link]{font-size:.9rem;border-radius:30px;text-align:center}.writing form>button{align-self:center;min-width:180px;border-radius:30px}.writing .up[hidden]{display:none}
+#saved{text-align:center;font-size:.85rem;opacity:.7;min-height:1.4em}.peek{margin-top:28px;padding:28px 18px;border-top:1px solid #8884;text-align:center}.peek[hidden]{display:none}.peek .verse,.peek h3{text-align:center}
+@media(prefers-reduced-motion:reduce){.bone,.liked{animation:none}}
+@media(max-width:700px){header nav a{display:none}header nav b{width:100%;text-align:center;margin:0}#admin,#contact{display:none!important}
+.dock{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:15;background:#10163af2;color:#eef0fa;border-top:1px solid #f2a71b44;padding:6px 8px calc(6px + env(safe-area-inset-bottom))}.dock a{flex:1;display:flex;flex-direction:column;align-items:center;gap:2px;padding:6px;border-radius:16px;text-decoration:none;font-size:.78rem}.dock i{font-style:normal;font-size:1.35rem;line-height:1}.dock a[data-on]{color:#f2a71b;background:#ffffff12}
+body{padding-bottom:76px}#back{bottom:calc(86px + env(safe-area-inset-bottom))!important}}
+header nav a[href="#home"],header nav a[href="#home"][data-on]{background:#e8577e;color:#10132a;font-weight:700}
+header nav a[href="#write"],header nav a[href="#write"][data-on]{background:#f2a71b;color:#10132a;font-weight:700}
+header nav a[href="#desk"],header nav a[href="#desk"][data-on]{background:#7c8cf8;color:#10132a;font-weight:700}
+header nav a[data-on]{outline:3px solid #fff;outline-offset:2px}header nav a:hover{translate:0 -3px}
+.dock a[href="#home"] i{color:#e8577e}.dock a[href="#write"] i{color:#f2a71b}.dock a[href="#desk"] i{color:#7c8cf8}
+nav.more{grid-template-columns:repeat(auto-fit,minmax(180px,1fr));max-width:440px;margin:28px auto 0;gap:10px}
+nav.more a{align-items:center;justify-content:center;text-align:center;padding:10px 16px;border-radius:16px;gap:2px}
+nav.more b{display:block;width:100%;height:auto;margin:0;padding:0;text-align:center;text-shadow:none;color:var(--ink);font:1.15rem/1.6 'Tiro Devanagari Hindi',serif}
+.join-note a{text-decoration:none;color:#f2c46b;transition:color .3s}.join-note a:hover,.join-note a:focus-visible{color:#ff8fab}
+body.page [data-report]{opacity:1;text-decoration:none!important;font-size:.85rem;padding:8px 18px;border-radius:30px;border:1px solid #ff8fab88;background:color-mix(in srgb,var(--paper) 80%,transparent);color:var(--ink);transition:.3s}
+body.page [data-report]:hover,body.page [data-report]:focus-visible{text-decoration:none!important;border-color:#ff8fab;color:#ff8fab}
+body.page [data-report]::before{content:"⚑ ";color:#ff8fab}
+select option{background:#fff;color:#171b33}
+.writing{--ink:#171b33;--paper:#fffdf7;color-scheme:light;max-width:720px;background:#fffdf7;color:#171b33;padding:clamp(20px,5vw,44px);border-radius:28px;box-shadow:0 20px 50px #0007}
+.writing h2{opacity:1;color:#171b33;font-size:1.7rem;margin-top:0}
+.writing form{gap:14px}
+.writing input,.writing textarea,.writing select,.writing input[name=title],.writing input[name=link]{background:#fff;color:#171b33;border:1.5px solid #777d99;border-radius:14px;opacity:1;margin:0}
+.writing select{background:#17214a;color:#fff;border-color:#17214a;border-radius:30px;font-weight:700;padding:10px 20px}
+.writing input[name=title]{font-size:1.6rem}.writing textarea{min-height:40vh;font-weight:400;padding:18px}
+.writing input[name=link]{font-size:1rem;border-radius:30px}
+.writing ::placeholder{color:#4f5573;opacity:1}
+.writing input:focus,.writing input:focus-visible,.writing textarea:focus,.writing textarea:focus-visible,.writing input[name=title]:focus-visible{outline:3px solid #3f55b5;outline-offset:1px;background:#fff;border-color:#3f55b5}
+.writing form>button{font-weight:700;font-size:1.05rem;color:#171b33;min-height:48px}
+.writing label{color:#171b33;font-weight:700}
+#saved{opacity:1;color:#2f6b45;font-weight:700}
+.peek{border-top:1.5px solid #c9c5b8;color:#171b33}.peek small{color:#4f5573;font-weight:700}
+.writing .join-note a{color:#8e3456}
+.dock{display:none!important}
+@media(max-width:1100px){header nav{justify-content:center;gap:8px}header nav b{width:100%;text-align:center;margin:0}
+header nav a{display:flex!important;align-items:center;justify-content:center;min-height:44px;padding:0 18px!important;white-space:nowrap}
+body{padding-bottom:0!important}#back{bottom:calc(72px + env(safe-area-inset-bottom))!important}}
+#back{background:#17214af2!important;color:#ffd47a!important;border:1px solid #ffd47a88!important;font-size:.9rem;padding:10px 16px!important;transition:transform .3s,opacity .3s}
+#back.away{transform:translateY(200px);opacity:0;pointer-events:none}
+.writing{position:relative;border-radius:30px;background:radial-gradient(circle at 50% -10%,#ffe7b0 0,transparent 45%),#fffaf0;box-shadow:0 0 0 1px #d9a441,0 0 0 8px #fffaf022,0 30px 70px #0008;animation:ease-in .6s ease both;padding-top:clamp(26px,5vw,48px)}
+.writing::before{content:"";position:absolute;inset:10px;border:1px solid #d9a44166;border-radius:22px;pointer-events:none}
+.writing>*{position:relative}.writing h2{font-size:clamp(1.8rem,5vw,2.4rem);margin:0}.hint{text-align:center;margin:4px 0 22px;color:#666179;font-style:italic;font-family:'Tiro Devanagari Hindi',serif}
+.writing select[name=kind]{display:none}
+.kinds{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-bottom:22px}.kinds button{display:flex;align-items:center;gap:6px;min-height:42px;padding:6px 16px;border-radius:30px;border:1px solid #c9b98f;background:#fff;color:#171b33;font-size:.92rem}.kinds i{font-style:normal;color:#8e3456}
+.kinds button:hover{border-color:#17214a}.kinds button[aria-pressed=true]{background:#17214a;border-color:#17214a;color:#fff}.kinds [aria-pressed=true] i{color:#ffd47a}
+.writing input[name=title]{border:0;border-bottom:2px solid #d9a441;border-radius:0;background:transparent;font-size:1.8rem;padding:6px}
+.writing textarea{min-height:44vh;border:1px solid #d8ceb4;border-radius:18px;line-height:40px;padding:14px 18px;font-size:1.2rem;background:repeating-linear-gradient(transparent 0 39px,#17214a1c 39px 40px) 0 14px local,#fff}
+.writing textarea:focus,.writing textarea:focus-visible{background:repeating-linear-gradient(transparent 0 39px,#17214a1c 39px 40px) 0 14px local,#fff;outline:2px solid #3f55b5}
+.writing input[name=title]:focus,.writing input[name=title]:focus-visible{outline:none;border-color:#3f55b5;background:transparent}
+.writing input[name=link][hidden]{display:none}.count{display:block;text-align:right;color:#4f5573;min-height:1.2em;margin-top:-8px}
+.writing form>button{background:#17214a;border-color:#17214a;color:#ffd47a;min-width:220px;letter-spacing:.04em;box-shadow:0 10px 22px #17214a44}.writing form>button:hover{translate:0 -3px}
+#back{background:#ffd23f!important;color:#10132a!important;border:2px solid #fff!important;font-weight:700;box-shadow:0 0 0 2px #10132a,0 8px 22px #0008!important}
+</style></head><body>
+<header><nav><b>Mehfil</b><a href="#home">Home</a><a href="#write">Write</a><a href="#desk">My Canvas</a></nav>
+<div class="shama"></div><h1 id="hero">कुछ लफ़्ज़ रख जाओ इस चराग़ के पास,
+रात लंबी है, कोई पढ़ने आएगा।</h1><p>A gathering place for shayari, poems, thought, music and art.</p><form id="find"><input type="search" name="q" placeholder="Search a word, a line or a poet" aria-label="Search Mehfil" dir="auto"><button class="go">Search</button></form></header>
+<section class="tiles"><button class="tile" data-go="Shayari" style="--r:-4deg"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Two-Tone%20Fountain%20Pen%20Nib-Plum.jpg?width=500" alt="" onerror="this.onerror=null;this.src='data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%20400%20300%27%3E%3Crect%20width%3D%27400%27%20height%3D%27300%27%20fill%3D%27%233b2a4d%27/%3E%3Cpath%20d%3D%27M40%2050L250%2030L275%20265L60%20280Z%27%20fill%3D%27%23f6ecd4%27/%3E%3Cpath%20d%3D%27M75%2095q40-14%2075%200t75-4M80%20135q45-14%2080%200t70-4M85%20175q35-12%2070%200t50-2%27%20stroke%3D%27%2317214a%27%20stroke-width%3D%274%27%20fill%3D%27none%27/%3E%3Cpath%20d%3D%27M355%2025L215%20215l-12%2038%2030-24L372%2040Z%27%20fill%3D%27%23f2a71b%27%20stroke%3D%27%231a1200%27%20stroke-width%3D%273%27/%3E%3Cpath%20d%3D%27M290%20205h60v20q28%2015%2024%2055h-108q-4-40%2024-55Z%27%20fill%3D%27%2317214a%27%20stroke%3D%27%23f2a71b%27%20stroke-width%3D%274%27/%3E%3C/svg%3E'"><span>Shayari</span></button><button class="tile" data-go="Poem" style="--r:3deg"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Silver%20Pot%2C%20paper%2C%20ink%20%26%20pen.jpg?width=500" alt="" onerror="this.onerror=null;this.src='data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%20400%20300%27%3E%3Crect%20width%3D%27400%27%20height%3D%27300%27%20fill%3D%27%233b2a4d%27/%3E%3Cpath%20d%3D%27M40%2050L250%2030L275%20265L60%20280Z%27%20fill%3D%27%23f6ecd4%27/%3E%3Cpath%20d%3D%27M75%2095q40-14%2075%200t75-4M80%20135q45-14%2080%200t70-4M85%20175q35-12%2070%200t50-2%27%20stroke%3D%27%2317214a%27%20stroke-width%3D%274%27%20fill%3D%27none%27/%3E%3Cpath%20d%3D%27M355%2025L215%20215l-12%2038%2030-24L372%2040Z%27%20fill%3D%27%23f2a71b%27%20stroke%3D%27%231a1200%27%20stroke-width%3D%273%27/%3E%3Cpath%20d%3D%27M290%20205h60v20q28%2015%2024%2055h-108q-4-40%2024-55Z%27%20fill%3D%27%2317214a%27%20stroke%3D%27%23f2a71b%27%20stroke-width%3D%274%27/%3E%3C/svg%3E'"><span>Poem</span></button><button class="tile" data-go="Thought" style="--r:-2deg"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Bird%20Feather%20Feather%20Paper%20inkwell%20pen%20inkblot%20Edited%202020.jpg?width=500" alt="" onerror="this.onerror=null;this.src='data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%20400%20300%27%3E%3Crect%20width%3D%27400%27%20height%3D%27300%27%20fill%3D%27%233b2a4d%27/%3E%3Cpath%20d%3D%27M40%2050L250%2030L275%20265L60%20280Z%27%20fill%3D%27%23f6ecd4%27/%3E%3Cpath%20d%3D%27M75%2095q40-14%2075%200t75-4M80%20135q45-14%2080%200t70-4M85%20175q35-12%2070%200t50-2%27%20stroke%3D%27%2317214a%27%20stroke-width%3D%274%27%20fill%3D%27none%27/%3E%3Cpath%20d%3D%27M355%2025L215%20215l-12%2038%2030-24L372%2040Z%27%20fill%3D%27%23f2a71b%27%20stroke%3D%27%231a1200%27%20stroke-width%3D%273%27/%3E%3Cpath%20d%3D%27M290%20205h60v20q28%2015%2024%2055h-108q-4-40%2024-55Z%27%20fill%3D%27%2317214a%27%20stroke%3D%27%23f2a71b%27%20stroke-width%3D%274%27/%3E%3C/svg%3E'"><span>Thought</span></button><button class="tile" data-go="Music" style="--r:4deg"><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%20400%20300%27%3E%3Crect%20width%3D%27400%27%20height%3D%27300%27%20fill%3D%27%2317214a%27/%3E%3Cpath%20d%3D%27M150%20215V80l130-30v135%27%20stroke%3D%27%23f2a71b%27%20stroke-width%3D%2712%27%20fill%3D%27none%27/%3E%3Cellipse%20cx%3D%27122%27%20cy%3D%27218%27%20rx%3D%2734%27%20ry%3D%2725%27%20fill%3D%27%23f2a71b%27/%3E%3Cellipse%20cx%3D%27252%27%20cy%3D%27188%27%20rx%3D%2734%27%20ry%3D%2725%27%20fill%3D%27%23f2a71b%27/%3E%3C/svg%3E" alt=""><span>Music</span></button><button class="tile" data-go="Art" style="--r:-3deg"><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%20400%20300%27%3E%3Crect%20width%3D%27400%27%20height%3D%27300%27%20fill%3D%27%23f6ecd4%27/%3E%3Cpath%20d%3D%27M200%2045C80%2045%2035%20140%2075%20205s110%2050%20130%2030-10-45%2030-55%20120%2010%20125-45-60-90-160-90Z%27%20fill%3D%27%23c99a62%27/%3E%3Ccircle%20cx%3D%27120%27%20cy%3D%27130%27%20r%3D%2722%27%20fill%3D%27%23a8284f%27/%3E%3Ccircle%20cx%3D%27185%27%20cy%3D%2795%27%20r%3D%2722%27%20fill%3D%27%23f2a71b%27/%3E%3Ccircle%20cx%3D%27260%27%20cy%3D%27105%27%20r%3D%2722%27%20fill%3D%27%2317214a%27/%3E%3Ccircle%20cx%3D%27120%27%20cy%3D%27195%27%20r%3D%2722%27%20fill%3D%27%232f7d6d%27/%3E%3C/svg%3E" alt=""><span>Art</span></button></section>
+<main id="m"><div class="bone"></div><div class="bone"></div><div class="bone"></div></main>
+<nav class="dock" aria-label="Main"><a href="#home"><i>⌂</i>Home</a><a href="#write"><i>✎</i>Write</a><a href="#desk"><i>◉</i>My Canvas</a></nav>
+<footer><p>Made with love by Harsh ❤️</p><p class="links"><a href="#about">About</a><a href="#rules">Rules</a><a href="#privacy">Privacy</a><a href="#feedback">Feedback</a><a href="#credits">Photo credits</a><a href="mailto:keshavkalaan@gmail.com">Contact admin</a></p></footer>
+<div id="contact" hidden><p>Write to the admin</p><a href="mailto:keshavkalaan@gmail.com">keshavkalaan@gmail.com</a></div>
+<button id="admin">✉ Contact admin</button>
+<button id="back" hidden>← Back</button>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script>
+const PICS=['https://commons.wikimedia.org/wiki/Special:FilePath/Fountain%20pen%20writing%20%28literacy%29.jpg?width=1920', 'https://commons.wikimedia.org/wiki/Special:FilePath/Two-Tone%20Fountain%20Pen%20Nib-Plum.jpg?width=1920', 'https://commons.wikimedia.org/wiki/Special:FilePath/Silver%20Pot%2C%20paper%2C%20ink%20%26%20pen.jpg?width=1920', 'https://commons.wikimedia.org/wiki/Special:FilePath/Bird%20Feather%20Feather%20Paper%20inkwell%20pen%20inkblot%20Edited%202020.jpg?width=1920'];
+const pics=[...PICS].sort(()=>Math.random()-.5);
+const shuffle=()=>['--top','--low'].forEach((n,i)=>document.documentElement.style.setProperty(n,`url("${pics[i]}")`));
+shuffle();
+// Paste your two values from Supabase here
+const URL_='https://yuyesebvzlvspvizpxyc.supabase.co', KEY='sb_publishable_HmselqpdltRDxdG2Xr4enw_l_eB_QWx';
+const db=URL_?supabase.createClient(URL_,KEY):null;
+const $=s=>document.querySelector(s), E=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const KINDS=['Shayari','Poem','Thought','Music','Art'];
+let moved=0,going=false,user=null,me=null,posts=[],kind='All',q='';
+const sample=[];
+async function run(p){const r=await p;if(r.error){alert(r.error.message);throw r.error}return r.data}
+async function load(){
+ if(!db){posts=[...saved(),...sample].map(p=>({...p,profiles:{...p.profiles,contact_email:myMail()}}));return}
+ user=(await db.auth.getSession()).data.session?.user||null;
+ me=user?await run(db.from('profiles').select().eq('id',user.id).single()):null;
+ posts=await run(db.from('posts').select('*,profiles!posts_author_fkey(*),likes(user_id),comments(id,body,user_id,profiles(name))').order('created_at',{ascending:false}));
+ posts.forEach(p=>{if(p.kind=='Philosophy'.valueOf())p.kind='Thought'});
+}
+const need=()=>{if(!db){alert('Preview mode: connect Supabase first.');return true}if(!user){location.hash='join';return true}};
+function card(p,full){
+ if(!full)return `<a class="float k-${E(p.kind)} v${Number(p.id)%4}" href="#p-${p.id}"><i class="seal" aria-hidden="true"><img alt="" src="${E(document.querySelector('.tile[data-go="'+p.kind+'"] img')?.src||'')}"></i><h3 dir="auto">${E(p.title)}</h3><small>${E(p.kind)} by ${E(p.profiles?.name)}</small><span class="meta">${p.created_at?`<span>${new Date(p.created_at).toLocaleDateString('en-IN',{day:'numeric',month:'short',year:'numeric'})}</span>`:''}<span>♥ ${p.likes.length} ${p.likes.length==1?'like':'likes'}</span><span>💬 ${p.comments.length} ${p.comments.length==1?'comment':'comments'}</span><span>↗ ${p.shares||0} ${p.shares==1?'share':'shares'}</span></span><span class="read">Open →</span></a>`;const u=/^https:\/\//.test(p.link||'')?p.link:'',own=u.includes('/storage/v1/object/public/media/');
+ const link=!u?'':own&&/\.(jpe?g|png|webp|gif)$/i.test(u)?`<img class="piece" src="${E(u)}" alt="${E(p.title)}" loading="lazy">`:own&&/\.(mp3|m4a|wav|ogg)$/i.test(u)?`<audio controls preload="none" src="${E(u)}"></audio>`:`<p><a href="${E(u)}" target="_blank" rel="noopener">Open the attached piece</a></p>`;
+ return `<article class="read-page"><div class="post-head"><span class="chip">${E(p.kind)}</span><h2 dir="auto">${E(p.title)}</h2><a class="author" href="#by-${p.author}"><i aria-hidden="true">${E([...(p.profiles?.name||'?')][0].toUpperCase())}</i><span><b>${E(p.profiles?.name)}</b><small>${p.created_at?new Date(p.created_at).toLocaleDateString('en-IN',{day:'numeric',month:'long',year:'numeric'}):'View all pieces'}</small></span></a></div><div class="verse" dir="auto">${E(p.body)}</div>${link}
+ ${p.profiles?.contact_email?`<p class="write-to"><a href="mailto:${E(encodeURIComponent(p.profiles.contact_email).replace('%40','@'))}"><i aria-hidden="true">✉</i><span><small>Write to the poet</small>${E(p.profiles.name)}</span></a></p>`:''}
+ <div class="row"><button data-like="${p.id}">♥ ${p.likes.length}</button><button data-open="${p.id}">Comments ${p.comments.length}</button><button data-share="${p.id}">Share</button></div>
+ ${full?p.comments.map(c=>`<div class="cmt"><p dir="auto"><b>${E(c.profiles?.name)}</b> ${E(c.body)}</p><button type="button" data-rc="${c.id}">Report</button>${user&&(c.user_id==user.id||me?.role=='owner')?`<button type="button" data-delc="${c.id}">Delete</button>`:''}</div>`).join('')+`<form data-f="comment" data-id="${p.id}"><input name="body" required maxlength="500" placeholder="Say wah, or say more"><button>Post comment</button></form>`:''}</article>`}
+function list(){const n=$('.now');n.hidden=kind=='All'&&!q;n.querySelector('h2').textContent=q?'Results for “'+q+'”':kind;
+ document.querySelectorAll('.tile').forEach(t=>t.classList.toggle('sel',t.dataset.go==kind));
+ $('#find [name=q]').value=q;$('#back').hidden=kind=='All'&&!q;
+ const s=posts.filter(p=>(kind=='All'||p.kind==kind)&&(p.title+p.body+p.profiles?.name).toLowerCase().includes(q));
+ const up=media(kind)&&!q;
+ $('#list').innerHTML=s.map(p=>card(p)).join('')||`<div class="empty"><p>${up?'No '+kind.toLowerCase()+' here yet. Share yours.':q?'Nothing matches your search.':'Nothing here yet. Be the first to write it.'}</p><a class="write" href="#write" data-new="${up?kind:''}">${up?'↑ Upload '+kind.toLowerCase():'+ Write'}</a></div>`}
+const field=(n,ph,big)=>big?`<textarea name="${n}" rows="7" required placeholder="${ph}" dir="auto"></textarea>`:`<input name="${n}" required placeholder="${ph}">`;
+const login=`<h2>Sign in with your email</h2><form data-f="login"><input type="email" name="email" required placeholder="you@example.com"><button class="go">Email me a sign-in link</button></form>`;
+let preset='';
+const media=k=>k=='Music'||k=='Art';
+function fit(){const f=$('[data-f=post]');if(!f)return;const on=media(f.kind.value);f.querySelector('.up').hidden=!on;f.body.required=!on;f.body.placeholder=on?'A few words about it (optional)':'Your words'}
+document.addEventListener('change',e=>{if(e.target.name=='kind')fit()});
+const writer=()=>`<h2>Write something new</h2><form data-f="post"><select name="kind">${KINDS.map(k=>`<option>${k}</option>`).join('')}</select>${field('title','Title')}${field('body','Your words',1)}<label class="up" hidden>Upload a file (image or audio, up to 10 MB)<input type="file" name="file" accept=".jpg,.jpeg,.png,.webp,.gif,.mp3,.m4a,.wav,.ogg"></label><input name="link" type="url" placeholder="Link to your music or art (optional, https)"><button class="go">Publish</button></form>`;
+const saved=()=>{try{return JSON.parse(localStorage.mehfil||'[]')}catch{return[]}};
+const keep=a=>{try{localStorage.mehfil=JSON.stringify(a)}catch{alert('This browser could not save it.')}};
+const poets=()=>{const a=[...new Map(posts.filter(p=>p.author).map(p=>[p.author,p.profiles?.name])).entries()];return `<details class="crew"><summary>✒ Creators on Mehfil</summary><div>${a.map(([i,n])=>`<a href="#by-${i}">${E(n)}</a>`).join('')||'<p>No creators yet.</p>'}</div></details>`};
+const mailBox=v=>`<label>Contact email (optional, visible to everyone)<input type="email" name="contact_email" maxlength="120" value="${E(v)}"></label>`;
+const myMail=()=>{try{return localStorage.mehfilMail||''}catch{return ''}};
+async function render(){const h=location.hash.slice(1),m=$('#m');
+ document.body.classList.toggle('page',h.startsWith('p-'));
+ $('#back').hidden=(!h||h=='home')&&kind=='All'&&!q;
+ if(h.startsWith('p-')){const p=posts.find(x=>x.id==h.slice(2));m.innerHTML=p?card(p,1):'<p>This piece is no longer here.</p>'}
+ else if(h.startsWith('by-')){m.innerHTML=posts.filter(p=>p.author==h.slice(3)).map(p=>card(p)).join('')}
+ else if(h=='join'){ if(!user){m.innerHTML='<p>The subscription costs no money. Sign in, send one original poem or thought, and if it is accepted you can publish here.</p>'+login;return}
+  if(me.role!='reader'){m.innerHTML='<h2>You are in the circle</h2><p><a href="#desk">Write from My Canvas</a></p>';return}
+  const a=await run(db.from('applications').select().eq('user_id',user.id).order('id',{ascending:false}).limit(1));
+  m.innerHTML=a[0]?.status=='pending'?'<h2>Your piece is being read</h2><p>Check back soon.</p>':`<h2>Your entry piece</h2>${a[0]?'<p>The last one was not accepted. You are welcome to try another.</p>':''}<form data-f="apply">${field('title','Title')}${field('body','Your original poem or thought',1)}<button class="go">Send for review</button></form>`}
+ else if(h=='about'){m.innerHTML='<h2>About Mehfil</h2><p>A place for shayari, poems, thought, music and art.</p>'}
+ else if(h=='rules'){m.innerHTML='<h2>Rules</h2><p>Post and upload only your own work, or work you have permission to share. No hate, harassment or private details about others. The owner may remove anything that breaks these rules.</p>'}
+ else if(h=='privacy'){m.innerHTML='<h2>Privacy</h2><p>Your email is used to sign you in. Your pen name, contact email if added, posts, uploaded files, likes and comments are public. Entry pieces are seen by you and the owner. Feedback is read by the owner. To have your account removed, ask the owner.</p>'}
+ else if(h=='feedback'){m.innerHTML='<h2>Feedback</h2><form data-f="feedback"><textarea name="body" rows="6" required maxlength="2000" placeholder="What did you like? What should be better?" dir="auto"></textarea><input type="email" name="email" maxlength="120" placeholder="Your email, if you want a reply (optional)"><button class="go">Send feedback</button></form>'}
+ else if(h=='desk'){ if(!db){m.innerHTML='<h2>My Canvas</h2><p>Preview mode: what you publish here is saved only in this browser. Connect Supabase so others can read it.</p><form data-f="mail">'+mailBox(myMail())+'<button>Save email</button></form>'+writer()+saved().map(p=>`<p>${E(p.title)} <button data-edit="${p.id}">Edit</button> <button data-del="${p.id}">Delete</button></p>`).join('');return}
+  if(!user){m.innerHTML=login;return}
+  const mine=posts.filter(p=>p.author==user.id),sum=f=>mine.reduce((n,p)=>n+f(p),0);
+  let out=`<h2>${E(me.name)}’s canvas</h2><form data-f="name"><input name="name" required maxlength="60" value="${E(me.name)}" aria-label="Your pen name">${mailBox(me.contact_email)}<button>Save profile</button></form>`;
+  if(me.role=='reader')out+='<p><a href="#join">Send an entry piece to start publishing</a></p>';
+  else out+=`<p>${mine.length} pieces, ${sum(p=>p.views)} views, ${sum(p=>p.likes.length)} likes, ${sum(p=>p.comments.length)} comments</p>
+  <table><tr><th>Piece<th>Views<th>Likes<th>Comments<th></tr>${mine.map(p=>`<tr><td>${E(p.title)}<td>${p.views}<td>${p.likes.length}<td>${p.comments.length}<td><button data-edit="${p.id}">Edit</button> <button data-del="${p.id}">Delete</button>`).join('')}</table>
+  ${writer()}`;
+  if(me.role=='owner'){const a=await run(db.from('applications').select('*,profiles(name)').eq('status','pending'));
+   out+='<h2>Waiting for your review</h2>'+(a.map(x=>`<article><h3>${E(x.title)}</h3><small>${E(x.profiles.name)}</small><div class="verse">${E(x.body)}</div><button class="go" data-ok="${x.id}">Accept</button> <button data-no="${x.id}">Decline</button></article>`).join('')||'<p>No new entries.</p>')}
+  if(me.role=='owner'){const r=await db.from('feedback').select().order('id',{ascending:false}).limit(50);
+   out+='<h2>Feedback</h2>'+(r.data?.map(x=>`<article><div class="verse" dir="auto">${E(x.body)}</div><small>${E(x.email)}</small></article>`).join('')||'<p>No feedback yet.</p>')}
+  m.innerHTML=out+'<p><button data-out>Sign out</button></p>'}
+ else{m.innerHTML=`<div class="now" hidden><h2></h2><button data-go="All">Show all</button></div><div id="list"></div>${typeof poets=='function'?poets():''}`;list()}
+}
+const refresh=async()=>{await load();await render()};
+const setup=()=>{const f=$('[data-f=post]');if(f){if(preset){f.kind.value=preset;preset=''}fit()}};
+new MutationObserver(()=>{const f=$('[data-f=post]');if(f&&!f.dataset.ready){f.dataset.ready=1;setup()}}).observe($('#m'),{childList:true});
+document.addEventListener('click',e=>{const a=e.target.closest('nav .tab>a'),t=a?.parentElement,was=t?.classList.contains('open');document.querySelectorAll('.tab.open').forEach(x=>x.classList.remove('open'));if(a&&!was&&matchMedia('(hover:none)').matches){e.preventDefault();t.classList.add('open')}});
+document.addEventListener('click',e=>{const a=e.target.closest('[data-new]');if(a)preset=a.dataset.new});
+document.onclick=async e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset;
+ if(b.id=='admin'){$('#contact').hidden=!$('#contact').hidden;return}
+ if(d.edit){const p=posts.find(x=>x.id==d.edit),f=$('[data-f=post]');f.dataset.id=p.id;['kind','title','body','link'].forEach(n=>f[n].value=p[n]||'');fit();f.querySelector('button').textContent='Save changes';f.scrollIntoView();return}
+ if(b.id=='fresh'){pics.push(pics.shift());shuffle();await refresh();return}
+ if(b.id=='back'){if(location.hash&&location.hash!='#home'){if(moved){moved--;going=true;history.back()}else location.hash='home'}else{kind='All';q='';render();scrollTo({top:0,behavior:'smooth'})}return}
+ if(d.go){q='';kind=d.go;b.blur();if(location.hash!='#home')location.hash='home';else render();$('#m').scrollIntoView({behavior:'smooth'});return}
+ if(d.k){kind=d.k;render()}else if(d.open){location.hash='p-'+d.open}
+ else if(d.share){const u=location.href.split('#')[0]+'#p-'+d.share;navigator.share?navigator.share({url:u}).catch(()=>{}):navigator.clipboard.writeText(u).then(()=>b.textContent='Link copied')}
+ else if(d.like){if(need())return;const p=posts.find(x=>x.id==d.like),t=db.from('likes');await run(p.likes.some(l=>l.user_id==user.id)?t.delete().match({post_id:p.id,user_id:user.id}):t.insert({post_id:p.id}));refresh()}
+ else if(d.del&&confirm('Delete this piece for good?')){if(!db){keep(saved().filter(p=>p.id!=d.del));refresh();return}const path=posts.find(x=>x.id==d.del)?.link?.split('/storage/v1/object/public/media/')[1];await run(db.from('posts').delete().eq('id',d.del));if(path)await db.storage.from('media').remove([path]);refresh()}
+ else if(d.ok||d.no){await run(db.rpc('decide',{a:+(d.ok||d.no),ok:!!d.ok}));refresh()}
+ else if('out'in d){await db.auth.signOut();refresh()}};
+document.onsubmit=async e=>{e.preventDefault();const f=e.target;
+ if(f.id=='find'){q=f.q.value.trim().toLowerCase();kind='All';if(location.hash!='#home')location.hash='home';else await render();$('#m').scrollIntoView({behavior:'smooth'});return}
+ const v=Object.fromEntries(new FormData(f)),t=f.dataset.f;
+ if(t=='feedback'){if(!db){need();return}const b=f.querySelector('button');b.disabled=true;try{await run(db.from('feedback').insert(v));f.innerHTML='<p>Thank you. Your feedback has been sent.</p>'}finally{b.disabled=false}return}
+ const file=v.file;delete v.file;
+ if(!db){if(t=='mail'){try{localStorage.mehfilMail=v.contact_email}catch{alert('This browser could not save it.');return}f.querySelector('button').textContent='Saved';await load();return}if(t!='post'){need();return}if(f.dataset.id){keep(saved().map(p=>p.id==f.dataset.id?{...p,...v}:p));await refresh();return}keep([{...v,id:Date.now(),profiles:{name:'Harsh'},likes:[],comments:[],views:0},...saved()]);await load();kind='All';location.hash='home';return}
+ if(t=='login'){await run(db.auth.signInWithOtp({email:v.email,options:{emailRedirectTo:location.href.split('#')[0]}}));f.innerHTML='<p>We have sent you a sign-in link. Check your inbox, and also your Spam and Junk folders.</p>';return}
+ if(need())return;const btn=f.querySelector('button');btn.disabled=true;
+ try{if(t=='apply')await run(db.from('applications').insert(v));
+ if(t=='post'){
+  if(media(v.kind)&&file?.size){if(file.size>10485760){alert('That file is over 10 MB. Choose a smaller one.');return}
+   const ext=file.name.split('.').pop().toLowerCase(),types={jpg:'image/jpeg',jpeg:'image/jpeg',png:'image/png',webp:'image/webp',gif:'image/gif',mp3:'audio/mpeg',m4a:'audio/mp4',wav:'audio/wav',ogg:'audio/ogg'};
+   if(!types[ext]){alert('Use JPG, PNG, WEBP, GIF, MP3, M4A, WAV or OGG.');return}
+   const path=user.id+'/'+Date.now()+'.'+ext;btn.textContent='Uploading…';
+   const r=await db.storage.from('media').upload(path,file,{contentType:types[ext]});
+   if(r.error){alert(r.error.message);btn.textContent='Publish';return}
+   v.link=db.storage.from('media').getPublicUrl(path).data.publicUrl}
+  if(media(v.kind)&&!v.link){alert('Choose a file or paste a link.');return}}
+ if(t=='post')await run(f.dataset.id?db.from('posts').update(v).eq('id',f.dataset.id):db.from('posts').insert(v));
+ if(t=='name')await run(db.from('profiles').update(v).eq('id',user.id));
+ if(t=='comment')await run(db.from('comments').insert({post_id:+f.dataset.id,body:v.body}));
+ await refresh()}finally{btn.disabled=false}};
+function seen(){const h=location.hash;if(db&&h.startsWith('#p-'))db.rpc('add_view',{p:+h.slice(3)}).then()}
+onhashchange=()=>{if(going)going=false;else moved++;seen();document.activeElement.blur();render().then(()=>{const h=location.hash;if(h&&h!='#home')$('#m').scrollIntoView()})};
+refresh().then(seen);
+if(db)db.auth.onAuthStateChange(ev=>{if(ev=='SIGNED_IN')setTimeout(refresh)});
+</script><div id="toast" role="status"></div>
+<script>
+const toast=t=>{const el=$('#toast');el.textContent=t;clearTimeout(el.t);el.t=setTimeout(()=>el.textContent='',6000)};
+window.alert=toast;window.confirm=()=>true;
+let sort='new';const hero0=$('#hero').textContent;
+const card0=card;card=(p,full)=>{let h=card0(p,full);if(full)h=h.replace('<div class="row">',`<div class="row">`).replace('data-share',`data-share`)+`<p style="text-align:center"><button data-report="${p.id}">Report this piece</button></p>`;return h};
+const list0=list;list=()=>{posts.sort((a,b)=>(sort=='loved'?b.likes.length-a.likes.length:0)||new Date(b.created_at||0)-new Date(a.created_at||0));list0()};
+const draft=(k,v)=>{try{if(v===undefined)return JSON.parse(localStorage['draft-'+k]||'null');localStorage['draft-'+k]=JSON.stringify(v)}catch{return null}};
+const render0=render;render=async()=>{await render0();const h=location.hash.slice(1),m=$('#m');
+ const f=posts.find(p=>p.featured);$('#hero').textContent=f?f.body.split('\n').slice(0,4).join('\n'):hero0;
+ if(f)$('#hero').insertAdjacentHTML('beforeend',`<small><a href="#p-${f.id}">Sher of the day, by ${E(f.profiles?.name)}</a></small>`);
+ const l=$('#list');if(l){l.insertAdjacentHTML('beforebegin','<select id="sort" aria-label="Sort pieces"><option value="new">Newest</option><option value="loved">Most loved</option></select>');$('#sort').value=sort;$('#sort').onchange=e=>{sort=e.target.value;list()};list()}
+ if(h.startsWith('by-')){const p=posts.find(x=>x.author==h.slice(3))?.profiles;if(p)m.insertAdjacentHTML('afterbegin',`<div class="who">${p.avatar?`<img src="${E(p.avatar)}" alt="">`:''}<h2>${E(p.name)}</h2><p>${E(p.bio)}</p>${p.instagram?`<a href="https://instagram.com/${encodeURIComponent(p.instagram)}" target="_blank" rel="noopener">Instagram: @${E(p.instagram)}</a>`:''}</div>`)}
+ if(h.startsWith('p-')&&me?.role=='owner')m.insertAdjacentHTML('beforeend',`<button class="go" data-feature="${+h.slice(2)}">Make this the sher of the day</button>`);
+ if(h=='desk'){const nf=$('[data-f=name]');if(nf)nf.querySelector('button').insertAdjacentHTML('beforebegin',`<textarea name="bio" maxlength="300" placeholder="A short bio">${E(me.bio)}</textarea><input name="instagram" maxlength="30" placeholder="Instagram username" value="${E(me.instagram)}">${me.role=='reader'?'':'<label>Profile photo (optional)<input type="file" name="photo" accept="image/jpeg,image/png,image/webp"></label>'}`);
+  if(me?.role=='owner'){const r=await db.from('reports').select().order('id',{ascending:false}).limit(30);m.insertAdjacentHTML('beforeend','<h2>Reports</h2>'+(r.data?.map(x=>`<p>${E(x.note)} <a href="#p-${x.post_id}">Open piece</a></p>`).join('')||'<p>No reports.</p>'))}}
+ for(const k of ['post','apply']){const g=$(`[data-f=${k}]`),d=draft(k);if(!g||!d?.body)continue;if(posts.some(p=>p.body==d.body)){draft(k,null);continue}for(const n of ['kind','title','body','link'])if(g[n]&&d[n])g[n].value=d[n];if(k=='post')fit()}
+};
+document.addEventListener('input',e=>{const g=e.target.closest('[data-f=post],[data-f=apply]');if(g&&!g.dataset.id)draft(g.dataset.f,{kind:g.kind?.value,title:g.title.value,body:g.elements.body.value,link:g.link?.value})});
+window.addEventListener('click',async e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset;
+ if(d.del&&!d.sure){e.stopPropagation();d.sure=1;b.textContent='Tap again to delete';return}
+ if(d.report){if(need())return;const p=posts.find(x=>x.id==d.report);const r=await db.from('reports').insert({post_id:p.id,note:'Reported: '+p.title});toast(r.error?r.error.message:'Thank you. The owner will look at it.')}
+ if(d.feature){const r=await db.rpc('feature',{p:+d.feature});if(r.error)return toast(r.error.message);await load();toast('It is now the sher of the day.');render()}},true);
+window.addEventListener('submit',async e=>{const g=e.target;if(g.dataset.f!='name'||!db)return;e.preventDefault();e.stopPropagation();const v=Object.fromEntries(new FormData(g)),file=v.photo;delete v.photo;v.instagram=(v.instagram||'').replace(/[^A-Za-z0-9._]/g,'');
+ if(file?.size){if(file.size>10485760)return toast('That photo is over 10 MB.');const path=user.id+'/avatar-'+Date.now();const r=await db.storage.from('media').upload(path,file,{contentType:file.type});if(r.error)return toast(r.error.message);v.avatar=db.storage.from('media').getPublicUrl(path).data.publicUrl}
+ const r=await db.from('profiles').update(v).eq('id',user.id);if(r.error)return toast(r.error.message);await refresh();toast('Profile saved.')},true);
+window.addEventListener('click',e=>{const b=e.target.closest('[data-share]');if(!b||!db)return;const p=posts.find(x=>x.id==b.dataset.share);db.rpc('add_share',{p:p.id}).then(r=>{if(!r.error)p.shares=(p.shares||0)+1})},true);
+window.addEventListener('click',async e=>{const b=e.target.closest('[data-rc],[data-delc]');if(!b)return;const id=b.dataset.rc||b.dataset.delc;if(need())return;
+ const p=posts.find(x=>x.comments.some(c=>c.id==id)),c=p?.comments.find(c=>c.id==id);if(!c)return;
+ if(b.dataset.rc){b.disabled=true;const r=await db.from('reports').insert({post_id:p.id,note:('Comment by '+(c.profiles?.name||'someone')+': '+c.body).slice(0,280)});if(r.error){b.disabled=false;return toast(r.error.message)}b.textContent='Reported';toast('Thank you. The owner will look at it.');return}
+ if(!b.dataset.sure){b.dataset.sure=1;b.textContent='Tap again to delete';return}
+ const r=await db.from('comments').delete().eq('id',id).select();if(r.error||!r.data.length)return toast(r.error?.message||'This comment could not be deleted.');await refresh();toast('Comment deleted.')},true);
+const PHOTOS=['Fountain pen writing (literacy).jpg','Two-Tone Fountain Pen Nib-Plum.jpg','Silver Pot, paper, ink & pen.jpg','Bird Feather Feather Paper inkwell pen inkblot Edited 2020.jpg'];
+const page=n=>'https://commons.wikimedia.org/wiki/File:'+encodeURIComponent(n.replaceAll(' ','_'));
+const plain=h=>new DOMParser().parseFromString(h||'','text/html').body.textContent.trim();
+const render1=render;render=async()=>{await render1();if(location.hash!='#credits')return;const m=$('#m');
+ m.innerHTML='<h2>Photo credits</h2><p>The photographs on Mehfil are taken from <a href="https://commons.wikimedia.org" target="_blank" rel="noopener">Wikimedia Commons</a>. They belong to their creators and are used under the licences shown on each photo’s page. Some are cropped, tinted or faded here.</p>'+PHOTOS.map((n,i)=>`<p><a href="${page(n)}" target="_blank" rel="noopener">${E(n.replace('.jpg',''))}</a><br><small id="cr${i}">See the photo’s page for its creator and licence.</small></p>`).join('');
+ try{const r=await (await fetch('https://commons.wikimedia.org/w/api.php?action=query&format=json&origin=*&prop=imageinfo&iiprop=extmetadata&titles='+encodeURIComponent(PHOTOS.map(n=>'File:'+n).join('|')))).json();
+  for(const p of Object.values(r.query.pages)){const i=PHOTOS.findIndex(n=>'File:'+n==p.title),x=p.imageinfo?.[0]?.extmetadata,el=$('#cr'+i);if(!x||!el)continue;const by=plain(x.Artist?.value),lic=plain(x.LicenseShortName?.value),url=x.LicenseUrl?.value||'';if(!by||!lic)continue;
+   el.innerHTML=`By ${E(by)} · ${/^https?:/.test(url)?`<a href="${E(url)}" target="_blank" rel="noopener">${E(lic)}</a>`:E(lic)}`}}catch{}};
+const render2=render;render=async()=>{await render2();const h=location.hash.slice(1),m=$('#m');
+ if(h.startsWith('by-')){const w=m.querySelector('.who');if(w&&!w.querySelector('.who-name')){const name=w.querySelector('h2');name.className='who-name';if(!w.querySelector('img'))name.insertAdjacentHTML('beforebegin',`<span class="who-letter" aria-hidden="true">${E([...name.textContent][0]||'?')}</span>`);const n=m.querySelectorAll('.float').length;w.insertAdjacentHTML('beforeend',`<small>${n} ${n==1?'piece':'pieces'} on Mehfil</small>`);const a=w.querySelector('a');if(a){a.className='insta';a.textContent=a.textContent.replace('Instagram: ','◎ ')}}}
+ if(h!='desk'||!user||m.querySelector('.panel'))return;
+ let box;const panel=t=>{box=document.createElement('section');box.className='panel';if(t)box.innerHTML=`<h2>${t}</h2>`;m.append(box)};
+ [...m.childNodes].forEach((el,i)=>{const t=el.textContent||'';
+  if(el.tagName=='H2'){const title=t.startsWith('Waiting')?'Waiting for your review':t;if(!box){panel();}else panel();box.append(el);el.textContent=title;return}
+  if(!box)panel();
+  if(el.tagName=='P'&&/\d+ pieces?, \d+ views/.test(t)){panel('Your numbers');box.insertAdjacentHTML('beforeend','<div class="stats">'+[...t.matchAll(/(\d+) (\w+)/g)].map(x=>`<div><b>${x[1]}</b><span>${x[2]}</span></div>`).join('')+'</div>');el.remove();return}
+  if(el.tagName=='TABLE'){const w=document.createElement('div');w.className='scroll';w.append(el);box.append(w);return}
+  if(el.querySelector?.('[data-out]')){box=null;el.className='out';m.append(el);return}
+  box.append(el)});const out=m.querySelector('.out');if(out)m.append(out)};
+const fitVerse=()=>{const v=$('body.page .read-page .verse');if(!v)return;v.style.fontSize='';v.style.letterSpacing='';v.style.whiteSpace='pre';let z=parseFloat(getComputedStyle(v).fontSize);const min=innerWidth<600?15:16;
+ while(v.scrollWidth>v.clientWidth+1&&z>min){z-=.5;v.style.fontSize=z+'px';v.style.letterSpacing='0'}v.style.whiteSpace=''};
+const render4=render;render=async()=>{await render4();fitVerse();document.fonts?.ready.then(fitVerse)};
+window.addEventListener('resize',fitVerse);
+let editId=null;
+const render5=render;render=async()=>{
+ const old=$('.writing [data-f=post]'),keepv=old&&old.dataset.id?{id:old.dataset.id,title:old.title.value,body:old.elements.body.value}:null;
+ await render5();const h=location.hash.slice(1),m=$('#m');
+ document.body.classList.toggle('page',h.startsWith('p-')||h=='write');
+ document.querySelectorAll('.dock a,header nav a').forEach(a=>a.toggleAttribute('data-on',a.hash=='#'+(h||'home')));
+ document.querySelectorAll('[data-like]').forEach(b=>b.classList.toggle('liked',!!user&&!!posts.find(p=>p.id==b.dataset.like)?.likes.some(l=>l.user_id==user.id)));
+ if(h=='desk'){const f=m.querySelector('[data-f=post]');if(f){const box=f.closest('.panel')||f;box.innerHTML='<a class="write" href="#write">✎ Write something new</a>';box.classList.add('out')}
+  if(!user&&!m.querySelector('.join-note'))m.insertAdjacentHTML('beforeend','<p class="join-note">New here? <a href="#join">See how to join the Mehfil</a></p>')}
+ if(h.startsWith('p-')&&!m.querySelector('.more')){const p=posts.find(x=>x.id==h.slice(2));if(p&&posts.length>1){const i=posts.indexOf(p),next=posts[(i+1)%posts.length],others=posts.filter(x=>x!=p&&x!=next&&x.author==p.author).slice(0,2);
+   const row=(x,label)=>`<a href="#p-${x.id}"><small>${label}</small><b dir="auto">${E(x.title)}</b></a>`;
+   m.insertAdjacentHTML('beforeend',`<nav class="more" aria-label="Keep reading">${row(next,'Next '+E(next.kind.toLowerCase())+' →')}${others.map(x=>row(x,'More by '+E(p.profiles?.name))).join('')}</nav>`)}}
+ if(h!='write')return;
+ if(!user){m.innerHTML='<div class="writing">'+login+'<p class="join-note">New here? <a href="#join">See how to join the Mehfil</a></p></div>';return}
+ if(me.role=='reader'){location.hash='join';return}
+ m.innerHTML=`<div class="writing">${writer().replace('Write something new',editId||keepv?'Edit your piece':'A blank page')}<p id="saved" role="status"></p><section class="peek" hidden><small>Preview</small><h3 dir="auto"></h3><div class="verse" dir="auto"></div></section></div>`;
+ const f=$('.writing [data-f=post]'),id=keepv?.id||editId;
+ if(id){const p=posts.find(x=>x.id==id);if(p){f.dataset.id=p.id;for(const n of ['kind','title','body','link'])f.elements[n].value=p[n]||'';if(keepv){f.title.value=keepv.title;f.elements.body.value=keepv.body}f.querySelector('button').textContent='Save changes'}}
+ else{let d=draft('post');if(d?.body&&posts.some(p=>p.author==user.id&&p.body==d.body)){draft('post',null);d=null}if(d)for(const n of ['kind','title','body','link'])if(d[n])f.elements[n].value=d[n];if(preset){f.kind.value=preset;preset=''}}
+ fit();peek()};
+const peek=()=>{const f=$('.writing [data-f=post]'),v=$('.peek');if(!f||!v)return;const t=f.title.value,b=f.elements.body.value;v.hidden=!(t||b);v.querySelector('h3').textContent=t;v.querySelector('.verse').textContent=b};
+document.addEventListener('input',e=>{const f=e.target.closest('.writing [data-f=post]');if(!f)return;peek();$('#saved').textContent=f.dataset.id?'Not saved yet':'Draft saved on this device'});
+window.addEventListener('click',e=>{const b=e.target.closest('[data-edit]');if(b){e.stopPropagation();editId=b.dataset.edit;location.hash='write'}if(e.target.closest('a[href="#write"]'))editId=null},true);
+window.addEventListener('hashchange',()=>{if(location.hash!='#write'){editId=null;const f=$('.writing [data-f=post]');if(f)delete f.dataset.id}});
+document.addEventListener('submit',e=>{const f=e.target.closest('.writing [data-f=post]');if(!f||!db)return;const body=f.elements.body.value,title=f.title.value,id=f.dataset.id;let tries=0;
+ const t=setInterval(()=>{const done=posts.some(p=>p.author==user.id&&p.title==title&&p.body==body&&(!id||p.id==id));if(done){clearInterval(t);draft('post',null);editId=null;delete f.dataset.id;toast(id?'Changes saved.':'Published.');location.hash=id?'desk':'home'}else if(++tries>120)clearInterval(t)},500)},true);
+try{if(!localStorage.seenMehfil){localStorage.seenMehfil=1;setTimeout(()=>toast('Welcome to Mehfil. Read freely. To publish, send one piece of your own.'),900)}}catch{}
+let lastY=0;addEventListener('scroll',()=>{const y=Math.max(0,scrollY),b=$('#back');if(Math.abs(y-lastY)<8)return;b.classList.toggle('away',innerWidth<=1100&&y>lastY&&y>80);lastY=y},{passive:true});
+addEventListener('hashchange',()=>$('#back').classList.remove('away'));
+const dress=()=>{const w=$('.writing'),f=w?.querySelector('[data-f=post]');if(!f)return;const sel=f.kind;
+ if(!w.querySelector('.kinds')){const icon={Shayari:'✒',Poem:'❦',Thought:'✦',Music:'♫',Art:'✿'};
+  f.insertAdjacentHTML('beforebegin',`<p class="hint">Take your time. The lamp is lit.</p><div class="kinds" role="group" aria-label="What are you writing?">${KINDS.map(k=>`<button type="button" data-chip="${k}"><i aria-hidden="true">${icon[k]}</i>${k}</button>`).join('')}</div>`);
+  f.title.placeholder='Give it a title';f.title.setAttribute('aria-label','Title');f.elements.body.setAttribute('aria-label','Your words');
+  f.elements.body.insertAdjacentHTML('afterend','<small class="count"></small>')}
+ const k=sel.value,text=f.elements.body.value.trim();
+ w.querySelectorAll('[data-chip]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.chip==k));
+ f.elements.body.placeholder=media(k)?'A few words about it (optional)':k=='Thought'?'What has been on your mind?':'Pehli line yahan se…';
+ f.link.hidden=!media(k)&&!f.link.value;
+ const words=text?text.split(/\s+/).length:0,lines=text?text.split('\n').filter(x=>x.trim()).length:0;
+ f.querySelector('.count').textContent=words?`${lines} ${lines==1?'line':'lines'} · ${words} ${words==1?'word':'words'}`:''};
+const render6=render;render=async()=>{await render6();if(location.hash=='#write')dress()};
+document.addEventListener('input',e=>{if(e.target.closest('.writing'))dress()});
+document.addEventListener('click',e=>{const b=e.target.closest('[data-chip]');if(!b)return;const sel=$('.writing [data-f=post]').kind;sel.value=b.dataset.chip;sel.dispatchEvent(new Event('change',{bubbles:true}));sel.dispatchEvent(new Event('input',{bubbles:true}))});
+refresh();
+</script></body></html>
